@@ -4,4 +4,4 @@ select
 
 
 from cleaned_food
-group by food;
+group by food;                                                       
